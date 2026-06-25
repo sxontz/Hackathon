@@ -1,0 +1,1058 @@
+/* CommandCenter.css - Premium Fintech & AI Terminal Styles */
+
+:root {
+  --bg-primary: #0b0e11;
+  --bg-secondary: #12161a;
+  --bg-tertiary: #1e2329;
+  --text-main: #eaecef;
+  --text-muted: #848e9c;
+  --color-primary: #00f0ff;
+  --color-success: #0ecb81;
+  --color-warning: #f0b90b;
+  --color-danger: #f6465d;
+  --color-critical: #ff0055;
+  --glow-success: rgba(14, 203, 129, 0.15);
+  --glow-warning: rgba(240, 185, 11, 0.15);
+  --glow-danger: rgba(246, 70, 93, 0.15);
+  --glass-bg: rgba(18, 22, 26, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.05);
+}
+
+/* Base Terminal Layout */
+.command-center-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  font-family: 'Inter', -apple-system, sans-serif;
+  min-height: calc(100vh - 120px);
+}
+
+/* Glassmorphic Panel Cards */
+.cc-card {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.cc-card:hover {
+  border-color: rgba(0, 240, 255, 0.2);
+  box-shadow: 0 6px 30px rgba(0, 240, 255, 0.05);
+  transform: translateY(-2px);
+}
+
+/* Grid Layouts */
+.cc-hero-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 2.5fr;
+  gap: 16px;
+}
+
+.cc-main-grid {
+  display: grid;
+  grid-template-columns: 2.8fr 1.2fr;
+  gap: 16px;
+}
+
+.cc-left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cc-right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cc-three-col-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.2fr;
+  gap: 16px;
+}
+
+.cc-two-col-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* Section Header Styles */
+.cc-section-title {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  padding-bottom: 8px;
+}
+
+/* HERO: Command Center Header & Summary */
+.cc-hero-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 24px;
+}
+
+.cc-hero-status-glow {
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  padding: 6px 16px;
+  border-radius: 20px;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  box-shadow: 0 0 15px currentColor;
+  animation: pulse-glow 2s infinite ease-in-out;
+}
+
+.cc-status-healthy {
+  background-color: rgba(14, 203, 129, 0.1);
+  color: var(--color-success);
+}
+
+.cc-status-caution {
+  background-color: rgba(240, 185, 11, 0.1);
+  color: var(--color-warning);
+}
+
+.cc-status-high-risk {
+  background-color: rgba(246, 70, 93, 0.1);
+  color: var(--color-danger);
+}
+
+.cc-hero-summary-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.cc-hero-summary-text {
+  font-size: 15px;
+  line-height: 1.6;
+  font-weight: 500;
+  color: var(--text-main);
+  margin-bottom: 16px;
+}
+
+.cc-hero-metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 14px;
+}
+
+.cc-hero-metadata-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.cc-hero-meta-label {
+  font-size: 10px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.cc-hero-meta-val {
+  font-size: 14px;
+  font-weight: 700;
+  font-family: monospace;
+}
+
+/* 2. Live Market Intelligence scrolling feed */
+.cc-market-feed {
+  padding: 8px 16px;
+  overflow: hidden;
+}
+
+.cc-market-exchange-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+}
+
+.cc-market-exchange-row::-webkit-scrollbar {
+  height: 4px;
+}
+.cc-market-exchange-row::-webkit-scrollbar-thumb {
+  background: var(--bg-tertiary);
+  border-radius: 2px;
+}
+
+.cc-exchange-label {
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--text-muted);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.cc-exchange-ticker-grid {
+  display: flex;
+  gap: 12px;
+  width: max-content;
+  animation: scroll-tickers 30s linear infinite;
+}
+
+.cc-exchange-ticker-grid:hover {
+  animation-play-state: paused;
+}
+
+.cc-ticker-cell {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  border-radius: 6px;
+  padding: 8px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 140px;
+}
+
+.cc-ticker-cell:hover {
+  border-color: var(--color-primary);
+  background: rgba(0, 240, 255, 0.02);
+}
+
+.cc-ticker-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.cc-ticker-price {
+  font-size: 13px;
+  font-weight: 700;
+  font-family: monospace;
+}
+
+.cc-ticker-exchange-tag {
+  font-size: 8px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1px 4px;
+  border-radius: 2px;
+  align-self: flex-start;
+  margin-top: 2px;
+}
+
+/* 3. AI Social Media-style Intelligence Feed */
+.cc-social-feed-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 380px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.cc-social-feed-container::-webkit-scrollbar {
+  width: 4px;
+}
+.cc-social-feed-container::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 2px;
+}
+
+.cc-social-event {
+  background: rgba(255, 255, 255, 0.02);
+  border-left: 3px solid var(--text-muted);
+  padding: 10px 12px;
+  border-radius: 0 8px 8px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  position: relative;
+  transition: background 0.2s ease;
+}
+
+.cc-social-event:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.cc-event-level-info { border-left-color: var(--color-primary); }
+.cc-event-level-warning { border-left-color: var(--color-warning); }
+.cc-event-level-danger { border-left-color: var(--color-danger); }
+.cc-event-level-critical { border-left-color: var(--color-critical); }
+
+.cc-event-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+}
+
+.cc-event-badge {
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 9px;
+  padding: 1px 6px;
+  border-radius: 3px;
+}
+
+.cc-badge-info { background: rgba(0, 240, 255, 0.1); color: var(--color-primary); }
+.cc-badge-warning { background: rgba(240, 185, 11, 0.1); color: var(--color-warning); }
+.cc-badge-danger { background: rgba(246, 70, 93, 0.1); color: var(--color-danger); }
+.cc-badge-critical { background: rgba(255, 0, 85, 0.15); color: var(--color-critical); }
+
+.cc-event-time {
+  color: var(--text-muted);
+}
+
+.cc-event-title {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.cc-event-analysis {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+
+.cc-event-impact-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+}
+
+/* 4. Threat Detection Center (Interactive Cards) */
+.cc-threat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.cc-threat-card {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cc-threat-card:hover {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-1px);
+}
+
+.cc-threat-card-active {
+  border-color: var(--color-primary) !important;
+  background: rgba(0, 240, 255, 0.03) !important;
+  box-shadow: 0 0 10px rgba(0, 240, 255, 0.05);
+}
+
+.cc-threat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cc-threat-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cc-threat-trend {
+  font-size: 10px;
+  padding: 1px 4px;
+  border-radius: 3px;
+  font-family: monospace;
+}
+
+.cc-trend-up { background: rgba(246, 70, 93, 0.1); color: var(--color-danger); }
+.cc-trend-down { background: rgba(14, 203, 129, 0.1); color: var(--color-success); }
+.cc-trend-stable { background: rgba(255, 255, 255, 0.05); color: var(--text-muted); }
+
+.cc-threat-score-row {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.cc-threat-score-val {
+  font-size: 22px;
+  font-weight: 800;
+  font-family: monospace;
+}
+
+.cc-threat-score-pct {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.cc-threat-visual-bar {
+  height: 4px;
+  background: var(--bg-tertiary);
+  border-radius: 2px;
+  overflow: hidden;
+  position: relative;
+}
+
+.cc-threat-fill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.4s ease;
+}
+
+.cc-threat-explanation {
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.cc-threat-history-match {
+  font-size: 10px;
+  color: var(--text-muted);
+  border-top: 1px dashed rgba(255, 255, 255, 0.04);
+  padding-top: 6px;
+  margin-top: 4px;
+}
+
+/* 5. Historical Threat Memory Engine */
+.cc-memory-dna-row {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cc-dna-bar-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cc-dna-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.cc-dna-event-name {
+  font-weight: 700;
+}
+
+.cc-dna-match-pct {
+  font-weight: 800;
+  font-family: monospace;
+}
+
+.cc-dna-track {
+  height: 6px;
+  background: var(--bg-tertiary);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.cc-dna-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.5s ease;
+}
+
+/* 6. AI Trading Opportunities */
+.cc-opp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cc-opp-item {
+  background: rgba(255, 255, 255, 0.015);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  border-radius: 8px;
+  padding: 10px 12px;
+  display: grid;
+  grid-template-columns: 0.6fr 1.2fr 0.8fr 1fr;
+  align-items: center;
+  gap: 12px;
+}
+
+.cc-opp-coin {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cc-opp-avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--bg-tertiary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.cc-opp-symbol {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.cc-opp-confidence {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.cc-opp-conf-label {
+  font-size: 9px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.cc-opp-conf-bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cc-opp-conf-num {
+  font-size: 12px;
+  font-weight: 700;
+  font-family: monospace;
+}
+
+.cc-opp-conf-bar {
+  width: 50px;
+  height: 3px;
+  background: var(--bg-tertiary);
+  border-radius: 1.5px;
+  overflow: hidden;
+}
+
+.cc-opp-conf-fill {
+  height: 100%;
+  background: var(--color-primary);
+}
+
+.cc-opp-risk {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.cc-opp-summary {
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.3;
+}
+
+/* 7. Portfolio Intelligence & Exchange Connector */
+.cc-portfolio-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1.8fr;
+  gap: 16px;
+}
+
+.cc-portfolio-mini-score {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+  padding-right: 16px;
+}
+
+.cc-portfolio-health-label {
+  font-size: 10px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 8px;
+}
+
+.cc-portfolio-health-val {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--color-success);
+  font-family: monospace;
+}
+
+.cc-portfolio-info-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+}
+
+.cc-portfolio-metric {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.cc-portfolio-metric-val {
+  font-weight: 700;
+  font-family: monospace;
+}
+
+.cc-portfolio-suggest-box {
+  background: rgba(0, 240, 255, 0.02);
+  border: 1px solid rgba(0, 240, 255, 0.08);
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 11px;
+  line-height: 1.4;
+  margin-top: 6px;
+}
+
+.cc-portfolio-connect-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.cc-port-connect-row {
+  display: flex;
+  gap: 8px;
+}
+
+.cc-port-input {
+  background: var(--bg-tertiary);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  padding: 6px 10px;
+  color: var(--text-main);
+  font-size: 11px;
+  flex: 1;
+}
+
+.cc-port-input:focus {
+  border-color: var(--color-primary);
+  outline: none;
+}
+
+.cc-port-btn {
+  background: var(--color-primary);
+  color: #000;
+  font-weight: 700;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 11px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.cc-port-btn:hover {
+  opacity: 0.9;
+}
+
+/* 8. Sentinel Intel Hub (News & Education) */
+.cc-intel-grid {
+  display: grid;
+  grid-template-columns: 1.8fr 1.2fr;
+  gap: 16px;
+}
+
+.cc-news-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cc-news-item {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  padding-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cc-news-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.cc-news-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+.cc-news-title {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.cc-news-summary {
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.cc-news-badges {
+  display: flex;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+/* Learn Modules */
+.cc-learn-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cc-learn-item {
+  background: rgba(255, 255, 255, 0.015);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  border-radius: 6px;
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.cc-learn-icon {
+  font-size: 18px;
+}
+
+.cc-learn-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cc-learn-title {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cc-learn-desc {
+  font-size: 10px;
+  color: var(--text-muted);
+  line-height: 1.3;
+}
+
+/* 9. Sentinel AI Chat Assistant Widget */
+.cc-chat-widget {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 380px;
+  justify-content: space-between;
+}
+
+.cc-chat-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+.cc-chat-avatar {
+  font-size: 20px;
+}
+
+.cc-chat-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.cc-chat-title {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.cc-chat-status {
+  font-size: 9px;
+  color: var(--color-success);
+}
+
+.cc-chat-body {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-right: 4px;
+  max-height: 240px;
+  margin-bottom: 12px;
+}
+
+.cc-chat-body::-webkit-scrollbar {
+  width: 4px;
+}
+.cc-chat-body::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 2px;
+}
+
+.cc-chat-msg {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-width: 85%;
+}
+
+.cc-msg-user {
+  align-self: flex-end;
+}
+
+.cc-msg-agent {
+  align-self: flex-start;
+}
+
+.cc-chat-bubble {
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 11.5px;
+  line-height: 1.4;
+  white-space: pre-wrap;
+}
+
+.cc-msg-user .cc-chat-bubble {
+  background: var(--bg-tertiary);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  color: var(--text-main);
+  border-bottom-right-radius: 1px;
+}
+
+.cc-msg-agent .cc-chat-bubble {
+  background: rgba(0, 240, 255, 0.04);
+  border: 1px solid rgba(0, 240, 255, 0.1);
+  color: var(--text-main);
+  border-bottom-left-radius: 1px;
+}
+
+.cc-chat-time {
+  font-size: 8.5px;
+  color: var(--text-muted);
+  align-self: flex-end;
+  margin-top: 1px;
+}
+
+.cc-chat-prompts-row {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 6px;
+}
+
+.cc-chat-prompts-row::-webkit-scrollbar {
+  height: 3px;
+}
+.cc-chat-prompts-row::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.cc-chat-prompt-btn {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 10px;
+  color: var(--text-muted);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s;
+}
+
+.cc-chat-prompt-btn:hover {
+  background: rgba(0, 240, 255, 0.05);
+  border-color: var(--color-primary);
+  color: var(--text-main);
+}
+
+.cc-chat-input-row {
+  display: flex;
+  gap: 8px;
+}
+
+.cc-chat-text-input {
+  background: var(--bg-tertiary);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  padding: 8px 12px;
+  color: var(--text-main);
+  font-size: 11.5px;
+  flex: 1;
+}
+
+.cc-chat-text-input:focus {
+  border-color: var(--color-primary);
+  outline: none;
+}
+
+.cc-chat-send {
+  background: var(--bg-tertiary);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  color: var(--color-primary);
+  font-size: 12px;
+  padding: 0 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.cc-chat-send:hover {
+  background: var(--color-primary);
+  color: #000;
+}
+
+/* Typing Indicator Animation */
+.cc-chat-typing {
+  display: flex;
+  gap: 4px;
+  padding: 8px 14px;
+}
+
+.cc-typing-dot {
+  width: 4px;
+  height: 4px;
+  background: var(--text-muted);
+  border-radius: 50%;
+  animation: typing-bounce 1s infinite ease-in-out;
+}
+
+.cc-typing-dot:nth-child(2) { animation-delay: 0.2s; }
+.cc-typing-dot:nth-child(3) { animation-delay: 0.4s; }
+
+/* 10. Smart Alert System Log */
+.cc-alerts-log {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 380px;
+  overflow-y: auto;
+}
+
+.cc-alerts-log::-webkit-scrollbar {
+  width: 4px;
+}
+.cc-alerts-log::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 2px;
+}
+
+.cc-alert-log-item {
+  background: rgba(255, 255, 255, 0.01);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  border-radius: 6px;
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 11px;
+}
+
+.cc-alert-log-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cc-alert-log-badge {
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 8px;
+  padding: 1px 4px;
+  border-radius: 2px;
+}
+
+.cc-alert-log-time {
+  color: var(--text-muted);
+}
+
+.cc-alert-log-desc {
+  color: var(--text-main);
+  line-height: 1.3;
+}
+
+.cc-alert-log-action {
+  font-size: 10px;
+  color: var(--color-primary);
+  font-style: italic;
+}
+
+/* Animations Keyframes */
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 10px currentColor; opacity: 0.95; }
+  50% { box-shadow: 0 0 20px currentColor; opacity: 1; }
+}
+
+@keyframes scroll-tickers {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes typing-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+/* Responsive Overrides */
+@media (max-width: 1200px) {
+  .cc-hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .cc-main-grid {
+    grid-template-columns: 1fr;
+  }
+  .cc-three-col-row {
+    grid-template-columns: 1fr;
+  }
+  .cc-two-col-row {
+    grid-template-columns: 1fr;
+  }
+  .cc-threat-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .cc-threat-grid {
+    grid-template-columns: 1fr;
+  }
+}

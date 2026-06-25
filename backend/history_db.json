@@ -1,0 +1,314 @@
+{
+  "templates": {
+    "FTX Collapse": {
+      "news_panic": 0.95,
+      "onchain_outflow": 0.90,
+      "whale_panic": 0.85,
+      "funding_rate_anomaly": 0.80,
+      "open_interest_drop": 0.75,
+      "volume_anomaly": 0.90
+    },
+    "Terra Luna Depeg": {
+      "news_panic": 0.85,
+      "onchain_outflow": 0.60,
+      "whale_panic": 0.70,
+      "funding_rate_anomaly": 0.95,
+      "open_interest_drop": 0.85,
+      "volume_anomaly": 0.80
+    },
+    "March 2020 COVID Crash": {
+      "news_panic": 0.90,
+      "onchain_outflow": 0.50,
+      "whale_panic": 0.60,
+      "funding_rate_anomaly": 0.40,
+      "open_interest_drop": 0.90,
+      "volume_anomaly": 0.95
+    },
+    "Mt Gox Hack 2014": {
+      "news_panic": 0.80,
+      "onchain_outflow": 0.95,
+      "whale_panic": 0.75,
+      "funding_rate_anomaly": 0.20,
+      "open_interest_drop": 0.60,
+      "volume_anomaly": 0.70
+    },
+    "China Mining Ban 2021": {
+      "news_panic": 0.75,
+      "onchain_outflow": 0.55,
+      "whale_panic": 0.65,
+      "funding_rate_anomaly": 0.50,
+      "open_interest_drop": 0.70,
+      "volume_anomaly": 0.60
+    }
+  },
+  "timelines": {
+    "normal": [
+      {
+        "step": 0,
+        "description": "US stock markets open green, BTC trades flat with low volatility.",
+        "metrics": {
+          "news_panic": 0.05,
+          "onchain_outflow": 0.12,
+          "whale_panic": 0.08,
+          "funding_rate_anomaly": 0.02,
+          "open_interest_drop": 0.05,
+          "volume_anomaly": 0.04
+        },
+        "log": "System initialized. Scanning news, social sentiment, and whale transactions..."
+      },
+      {
+        "step": 1,
+        "description": "Standard retail inflows noticed across top-tier exchanges.",
+        "metrics": {
+          "news_panic": 0.06,
+          "onchain_outflow": 0.10,
+          "whale_panic": 0.07,
+          "funding_rate_anomaly": 0.03,
+          "open_interest_drop": 0.03,
+          "volume_anomaly": 0.06
+        },
+        "log": "Scan complete. Funding rates remain flat. Order-book spreads are normal."
+      },
+      {
+        "step": 2,
+        "description": "Option expiry volume registers, market absorbs the liquidity cleanly.",
+        "metrics": {
+          "news_panic": 0.08,
+          "onchain_outflow": 0.14,
+          "whale_panic": 0.09,
+          "funding_rate_anomaly": 0.04,
+          "open_interest_drop": 0.07,
+          "volume_anomaly": 0.09
+        },
+        "log": "Derivatives market showing stable open interest. No abnormal price pressure detected."
+      }
+    ],
+    "ftx_collapse": [
+      {
+        "step": 0,
+        "description": "FTT token trades flat. Coindesk publishes balance sheet leak of Alameda Research.",
+        "metrics": {
+          "news_panic": 0.15,
+          "onchain_outflow": 0.18,
+          "whale_panic": 0.12,
+          "funding_rate_anomaly": 0.05,
+          "open_interest_drop": 0.08,
+          "volume_anomaly": 0.10
+        },
+        "log": "Leak reported: Alameda holding large FTT assets. Risk levels: Low. Monitoring socials."
+      },
+      {
+        "step": 1,
+        "description": "CZ (Binance CEO) tweets that Binance will liquidate remaining FTT holdings.",
+        "metrics": {
+          "news_panic": 0.45,
+          "onchain_outflow": 0.32,
+          "whale_panic": 0.38,
+          "funding_rate_anomaly": 0.15,
+          "open_interest_drop": 0.12,
+          "volume_anomaly": 0.28
+        },
+        "log": "Binance liquidation tweet detected. Social panic metric rising. Sell orders beginning to stack."
+      },
+      {
+        "step": 2,
+        "description": "FTT price begins to slip. Whale movements detected moving FTT to Binance.",
+        "metrics": {
+          "news_panic": 0.58,
+          "onchain_outflow": 0.45,
+          "whale_panic": 0.62,
+          "funding_rate_anomaly": 0.28,
+          "open_interest_drop": 0.20,
+          "volume_anomaly": 0.44
+        },
+        "log": "Whale alert: $50M FTT moved to exchange addresses. Volume anomaly detected (3.2x normal)."
+      },
+      {
+        "step": 3,
+        "description": "FTX users start experiencing slow withdrawal speeds. Bank run rumors escalate.",
+        "metrics": {
+          "news_panic": 0.72,
+          "onchain_outflow": 0.75,
+          "whale_panic": 0.71,
+          "funding_rate_anomaly": 0.42,
+          "open_interest_drop": 0.35,
+          "volume_anomaly": 0.62
+        },
+        "log": "ON-CHAIN ALERT: Outflow from FTX wallets accelerating rapidly. Net reserve drops 25%."
+      },
+      {
+        "step": 4,
+        "description": "Binance signs non-binding LOI to acquire FTX. Volatility index hits new highs.",
+        "metrics": {
+          "news_panic": 0.80,
+          "onchain_outflow": 0.85,
+          "whale_panic": 0.78,
+          "funding_rate_anomaly": 0.60,
+          "open_interest_drop": 0.52,
+          "volume_anomaly": 0.78
+        },
+        "log": "LOI announcement. Massive liquidation cascades starting. Spreads widening to dangerous spreads."
+      },
+      {
+        "step": 5,
+        "description": "Binance backs out of FTX deal citing corporate due diligence and regulatory reviews.",
+        "metrics": {
+          "news_panic": 0.94,
+          "onchain_outflow": 0.92,
+          "whale_panic": 0.86,
+          "funding_rate_anomaly": 0.82,
+          "open_interest_drop": 0.78,
+          "volume_anomaly": 0.88
+        },
+        "log": "CRITICAL: Deal canceled. FTX withdrawal processing halted. High probability of insolvency."
+      },
+      {
+        "step": 6,
+        "description": "FTX files for Chapter 11 bankruptcy. FTT crashes below $2. Core market-wide panic.",
+        "metrics": {
+          "news_panic": 0.98,
+          "onchain_outflow": 0.96,
+          "whale_panic": 0.92,
+          "funding_rate_anomaly": 0.90,
+          "open_interest_drop": 0.85,
+          "volume_anomaly": 0.96
+        },
+        "log": "IMMUNE RESPONSE: Severity critical. Recommending leverage reduction (max 2x), pause all active agents."
+      }
+    ],
+    "terra_luna": [
+      {
+        "step": 0,
+        "description": "UST stablecoin begins slight de-peg to $0.985. Market dismisses it as temporary.",
+        "metrics": {
+          "news_panic": 0.10,
+          "onchain_outflow": 0.15,
+          "whale_panic": 0.18,
+          "funding_rate_anomaly": 0.12,
+          "open_interest_drop": 0.08,
+          "volume_anomaly": 0.14
+        },
+        "log": "UST minor depeg detected ($0.985). Historical depegs recovered within hours. Monitoring Anchor Protocol withdrawals."
+      },
+      {
+        "step": 1,
+        "description": "Large UST withdrawals from Anchor Protocol. $2B pulled in 24 hours.",
+        "metrics": {
+          "news_panic": 0.35,
+          "onchain_outflow": 0.42,
+          "whale_panic": 0.45,
+          "funding_rate_anomaly": 0.30,
+          "open_interest_drop": 0.18,
+          "volume_anomaly": 0.38
+        },
+        "log": "ALERT: Anchor Protocol TVL dropping rapidly. $2B withdrawn. UST selling pressure increasing on Curve pools."
+      },
+      {
+        "step": 2,
+        "description": "UST drops to $0.90. Luna Foundation Guard deploys BTC reserves to defend peg.",
+        "metrics": {
+          "news_panic": 0.60,
+          "onchain_outflow": 0.58,
+          "whale_panic": 0.65,
+          "funding_rate_anomaly": 0.55,
+          "open_interest_drop": 0.35,
+          "volume_anomaly": 0.62
+        },
+        "log": "UST at $0.90. LFG selling BTC reserves ($1.5B) to buy UST. Bitcoin price under pressure from LFG sales."
+      },
+      {
+        "step": 3,
+        "description": "UST death spiral begins. LUNA hyperinflation as mint/burn mechanism overwhelmed.",
+        "metrics": {
+          "news_panic": 0.82,
+          "onchain_outflow": 0.75,
+          "whale_panic": 0.80,
+          "funding_rate_anomaly": 0.88,
+          "open_interest_drop": 0.72,
+          "volume_anomaly": 0.85
+        },
+        "log": "CRITICAL: UST death spiral confirmed. LUNA supply hyperinflating. Exchanges beginning to halt LUNA trading."
+      },
+      {
+        "step": 4,
+        "description": "Terra blockchain halted. LUNA crashes 99.9%. $40B in value wiped out.",
+        "metrics": {
+          "news_panic": 0.95,
+          "onchain_outflow": 0.88,
+          "whale_panic": 0.90,
+          "funding_rate_anomaly": 0.92,
+          "open_interest_drop": 0.88,
+          "volume_anomaly": 0.92
+        },
+        "log": "IMMUNE RESPONSE: Terra chain halted. LUNA value essentially zero. Contagion spreading to broader DeFi. All positions suspended."
+      }
+    ],
+    "covid_crash": [
+      {
+        "step": 0,
+        "description": "COVID-19 cases rising globally. Traditional markets showing weakness. BTC holding $8K.",
+        "metrics": {
+          "news_panic": 0.25,
+          "onchain_outflow": 0.15,
+          "whale_panic": 0.12,
+          "funding_rate_anomaly": 0.08,
+          "open_interest_drop": 0.10,
+          "volume_anomaly": 0.18
+        },
+        "log": "COVID-19 pandemic fears rising. Traditional markets declining. Crypto showing early correlation to risk-off sentiment."
+      },
+      {
+        "step": 1,
+        "description": "WHO declares pandemic. S&P 500 circuit breaker triggered. BTC falls to $7K.",
+        "metrics": {
+          "news_panic": 0.65,
+          "onchain_outflow": 0.35,
+          "whale_panic": 0.40,
+          "funding_rate_anomaly": 0.25,
+          "open_interest_drop": 0.45,
+          "volume_anomaly": 0.55
+        },
+        "log": "WHO pandemic declaration. Global panic selling across all asset classes. Crypto not spared. Correlation to equities at all-time high."
+      },
+      {
+        "step": 2,
+        "description": "Black Thursday: BTC crashes 40% in single day. Massive liquidation cascade.",
+        "metrics": {
+          "news_panic": 0.88,
+          "onchain_outflow": 0.55,
+          "whale_panic": 0.72,
+          "funding_rate_anomaly": 0.45,
+          "open_interest_drop": 0.85,
+          "volume_anomaly": 0.92
+        },
+        "log": "BLACK SWAN: BTC flash crashes from $8K to $3.8K. $1.6B liquidated in 24h. BitMEX engine overload. DeFi liquidation cascades across MakerDAO."
+      },
+      {
+        "step": 3,
+        "description": "Fed announces unlimited QE. Markets stabilize. BTC bounces from $3.8K to $5.5K.",
+        "metrics": {
+          "news_panic": 0.55,
+          "onchain_outflow": 0.40,
+          "whale_panic": 0.35,
+          "funding_rate_anomaly": 0.20,
+          "open_interest_drop": 0.60,
+          "volume_anomaly": 0.70
+        },
+        "log": "Fed intervention. Unlimited quantitative easing announced. Risk assets stabilizing. Whale accumulation detected at $4K-$5K range."
+      },
+      {
+        "step": 4,
+        "description": "Recovery phase: BTC reclaims $6K. On-chain data shows strong accumulation by long-term holders.",
+        "metrics": {
+          "news_panic": 0.30,
+          "onchain_outflow": 0.20,
+          "whale_panic": 0.18,
+          "funding_rate_anomaly": 0.10,
+          "open_interest_drop": 0.30,
+          "volume_anomaly": 0.45
+        },
+        "log": "Recovery underway. Long-term holder accumulation at highest levels since 2018. Sentiment shifting from fear to cautious optimism."
+      }
+    ]
+  }
+}
